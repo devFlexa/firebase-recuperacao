@@ -1,0 +1,116 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #d7d2cc, #36a2f6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container principal */
+.container {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Cartões internos */
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Títulos */
+.card h2 {
+    text-align: center;
+    color: #304352;
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #304352;
+}
+
+/* Botões */
+button {
+    padding: 12px;
+    background-color: #197dca;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #22303c;
+}
+
+/* Erros */
+.error {
+    color: #ff4b4b;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Divisor */
+.divider {
+    text-align: center;
+    color: #555;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+/* Lista de Cadastrados */
+ul {
+    list-style: none;
+    margin-top: 15px;
+    padding: 0;
+}
+
+ul li {
+    background: #f0f0f0;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Botão de Logout */
+.logout-btn {
+    margin-top: 20px;
+    width: 100%;
+    background-color: #ff4b4b;
+}
+
+.logout-btn:hover {
+    background-color: #d93d3d;
+}
+
+#logo-senai{
+    width: 150px;
+}
